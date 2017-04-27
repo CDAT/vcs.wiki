@@ -1,4 +1,5 @@
 Lists of commits tested
 ```
+1095597a245028e9847a205f24c8285e3c927783 LLNL-MAC pending Thu Apr 27 08:53:47 2017
 04ac50759a1028441268e0a83afafe7dda7850f2 LLNL-MAC pending Thu Apr 27 08:50:05 2017
 ```
